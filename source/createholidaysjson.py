@@ -29,7 +29,7 @@ def createjson():
             except ValueError:
                 continue # ヘッダーの再読込や不正な行をスキップ
                 
-    with open("shukujitsu.json", "w", encoding="utf-8") as f:
+    with open("source/shukujitsu.json", "w", encoding="utf-8") as f:
         json.dump(data_list, f, indent=4, ensure_ascii=False)
 
 if __name__ == "__main__":
